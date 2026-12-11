@@ -35,10 +35,10 @@ body {
 }
 
 .card-img-top {
-    height: 200px;
+    height: 300px;
     width: 100% !important;
     object-fit: cover !important;
-    border-radius: 1 rem !important;
+    border-radius: 1rem !important;
 }
 
 .card-body {
@@ -102,4 +102,18 @@ body {
 .edit-btn {
     background-color: #fe424d;
     border: none ;
+}
+
+/* Show Page */
+.show-img {
+    height: 30vh;
+}
+
+.btns {
+    display: flex;
+}
+
+.show-card {
+    padding-left: 0;
+    padding-right: 0;
 }
